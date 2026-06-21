@@ -1,0 +1,113 @@
+.landing {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+.center {
+  text-align: center;
+  max-width: 520px;
+  width: 100%;
+}
+
+.eyebrow {
+  font-family: 'Cinzel', serif;
+  font-size: 9px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: rgba(201,168,76,0.6);
+  margin-bottom: 1.25rem;
+}
+
+.title {
+  font-family: 'Cinzel', serif;
+  font-size: clamp(26px, 5vw, 42px);
+  font-weight: 600;
+  color: var(--parchment);
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+}
+
+.title span {
+  color: var(--gold);
+}
+
+.subtitle {
+  font-family: 'IM Fell English', serif;
+  font-size: 15px;
+  color: var(--parchment-muted);
+  font-style: italic;
+  margin-bottom: 1.5rem;
+}
+
+.epigraph {
+  font-family: 'IM Fell English', serif;
+  font-size: 13px;
+  color: rgba(245,239,230,0.3);
+  font-style: italic;
+  line-height: 1.7;
+  margin-bottom: 2.5rem;
+  border-left: 1px solid var(--border);
+  padding-left: 1rem;
+  text-align: left;
+  max-width: 340px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.bigBtn {
+  padding: 14px 28px !important;
+  font-size: 11px !important;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+  background: var(--surface);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+}
+
+.formTitle {
+  font-family: 'Cinzel', serif;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: rgba(201,168,76,0.5);
+  margin-bottom: 0.5rem;
+}
+
+.formRow {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-top: 4px;
+}
+
+.hint {
+  font-size: 12px;
+  color: var(--parchment-muted);
+  font-style: italic;
+  font-family: 'IM Fell English', serif;
+}
+
+.error {
+  font-size: 13px;
+  color: var(--danger);
+  font-family: 'IM Fell English', serif;
+  font-style: italic;
+}
