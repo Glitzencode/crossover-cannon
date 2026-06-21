@@ -1,0 +1,229 @@
+.page { animation: fadeUp 0.3s ease; }
+
+.header { margin-bottom: 1.5rem; }
+
+.title {
+  font-family: 'Cinzel', serif;
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--parchment);
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  font-family: 'IM Fell English', serif;
+  font-size: 12px;
+  color: var(--parchment-muted);
+  font-style: italic;
+}
+
+.tabs {
+  display: flex;
+  gap: 2px;
+  margin-bottom: 1.5rem;
+  border-bottom: 0.5px solid var(--border);
+}
+
+.tab {
+  font-family: 'Cinzel', serif;
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--parchment-muted);
+  padding: 8px 16px;
+  background: none;
+  border: none;
+  border-bottom: 1.5px solid transparent;
+  margin-bottom: -0.5px;
+  cursor: pointer;
+  transition: color 0.15s;
+}
+.tab:hover { color: var(--parchment); }
+.tabActive { color: var(--gold) !important; border-bottom-color: var(--gold) !important; }
+
+.panel { min-height: 300px; }
+
+.noteHint, .limitsHint {
+  font-family: 'IM Fell English', serif;
+  font-size: 13px;
+  color: var(--parchment-muted);
+  font-style: italic;
+  margin-bottom: 1.25rem;
+  line-height: 1.65;
+}
+
+.empty {
+  font-family: 'IM Fell English', serif;
+  font-size: 14px;
+  font-style: italic;
+  color: var(--parchment-muted);
+  text-align: center;
+  padding: 1.5rem;
+  border: 0.5px dashed var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 1rem;
+}
+
+.noteList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 1rem;
+}
+
+.noteItem {
+  background: var(--surface);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.9rem 1rem;
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 12px;
+  align-items: start;
+}
+
+.noteText {
+  font-family: 'IM Fell English', serif;
+  font-size: 15px;
+  color: var(--parchment);
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.noteMeta {
+  font-size: 11px;
+  color: var(--parchment-muted);
+  font-style: italic;
+  padding-top: 2px;
+  white-space: nowrap;
+}
+
+.noteForm {
+  background: var(--surface);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Limits */
+.activeBox {
+  background: rgba(201,168,76,0.06);
+  border: 0.5px solid var(--gold-dim);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.activeLabel {
+  font-family: 'Cinzel', serif;
+  font-size: 9px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: rgba(201,168,76,0.6);
+  margin-bottom: 0.75rem;
+}
+
+.activeLimitItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'IM Fell English', serif;
+  font-size: 14px;
+  color: var(--parchment);
+  margin-bottom: 4px;
+}
+
+.activeGlyph {
+  color: var(--gold);
+  font-size: 11px;
+}
+
+.limitList {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 1.25rem;
+}
+
+.limitItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0.7rem 1rem;
+  background: var(--surface);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius);
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.limitActive {
+  background: rgba(201,168,76,0.06) !important;
+  border-color: var(--gold-dim) !important;
+}
+
+.limitToggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.limitCheck {
+  font-size: 14px;
+  color: var(--gold);
+  display: block;
+  width: 20px;
+  text-align: center;
+  opacity: 0.5;
+}
+
+.limitActive .limitCheck { opacity: 1; }
+
+.limitLabel {
+  font-family: 'IM Fell English', serif;
+  font-size: 15px;
+  color: var(--parchment);
+  flex: 1;
+}
+
+.customForm {
+  background: var(--surface);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.formRow { display: flex; gap: 8px; }
+
+.safetyNote {
+  background: rgba(245,239,230,0.03);
+  border: 0.5px solid rgba(201,168,76,0.15);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.5rem;
+  margin-top: 1rem;
+}
+
+.safetyTitle {
+  font-family: 'Cinzel', serif;
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: var(--gold);
+  margin-bottom: 0.5rem;
+}
+
+.safetyNote p {
+  font-family: 'IM Fell English', serif;
+  font-size: 14px;
+  color: var(--parchment-muted);
+  line-height: 1.65;
+}
+
+.safetyNote strong {
+  color: var(--parchment);
+  font-weight: 600;
+}

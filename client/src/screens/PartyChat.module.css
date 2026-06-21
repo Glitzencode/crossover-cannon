@@ -1,0 +1,96 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 56px - 6rem);
+  animation: fadeUp 0.3s ease;
+}
+
+.header { margin-bottom: 1rem; flex-shrink: 0; }
+
+.title {
+  font-family: 'Cinzel', serif;
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--parchment);
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  font-family: 'IM Fell English', serif;
+  font-size: 12px;
+  color: var(--parchment-muted);
+  font-style: italic;
+}
+
+.chatBox {
+  flex: 1;
+  overflow-y: auto;
+  background: var(--surface);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.empty {
+  font-family: 'IM Fell English', serif;
+  font-size: 14px;
+  font-style: italic;
+  color: var(--parchment-muted);
+  text-align: center;
+  margin: auto;
+}
+
+.msg {
+  display: flex;
+  flex-direction: column;
+  max-width: 70%;
+  gap: 2px;
+}
+
+.me { align-self: flex-end; align-items: flex-end; }
+.them { align-self: flex-start; align-items: flex-start; }
+
+.msgAuthor {
+  font-family: 'Cinzel', serif;
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: var(--gold);
+  opacity: 0.6;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+
+.msgBubble {
+  font-family: 'IM Fell English', serif;
+  font-size: 15px;
+  color: var(--parchment);
+  background: rgba(245,239,230,0.06);
+  border: 0.5px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 14px;
+  line-height: 1.5;
+}
+
+.me .msgBubble {
+  background: rgba(201,168,76,0.1);
+  border-color: var(--gold-dim);
+}
+
+.msgTime {
+  font-size: 10px;
+  color: var(--parchment-muted);
+  opacity: 0.5;
+  font-family: 'IM Fell English', serif;
+}
+
+.inputRow {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.inputRow input { flex: 1; }
